@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pathfinding Visualiser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Pathfinding Visualiser</h1>
+  <canvas id="grid"></canvas>
+  <div class="controls">
+    <select id="algoSelect">
+      <option value="bfs">BFS</option>
+      <option value="astar">A*</option>
+      <option value="dijkstra">Dijkstra</option>
+    </select>
+    <button id="runBtn">Run</button>
+    <button id="clearPathBtn">Clear Path</button>
+    <button id="clearWallsBtn">Clear Walls</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
